@@ -1,0 +1,5 @@
+.kiln/venv/
+.kiln/work/
+build/
+__pycache__/
+*.py[cod]

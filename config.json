@@ -1,0 +1,14 @@
+{
+  "name": "Plasma Packer",
+  "id": "plasma_packer",
+  "version": "0.4.2",
+  "entrypoints": {
+    "main": "src/main.py"
+  },
+  "icon": "",
+  "gui": false,
+  "dependencies": [],
+  "data": [
+    "data/*"
+  ]
+}
